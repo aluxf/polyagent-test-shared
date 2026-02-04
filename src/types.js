@@ -14,3 +14,12 @@
  * @property {any} data
  * @property {string} [error]
  */
+
+/**
+ * @typedef {Object} Todo
+ * @property {number} id
+ * @property {string} name
+ * @property {string} description
+ * @property {string} dueDate
+ * @property {string} createdAt
+ */
