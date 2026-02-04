@@ -1,0 +1,9 @@
+{
+  "name": "mock-shared",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo 'No tests yet'"
+  }
+}
