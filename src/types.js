@@ -14,3 +14,8 @@
  * @property {any} data
  * @property {string} [error]
  */
+
+/**
+ * @typedef {Object} UserStats
+ * @property {number} totalUsers
+ */
